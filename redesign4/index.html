@@ -40,6 +40,75 @@
       /* warm the cool-blue stock photography toward the gold/black brand */
       .hero-image{filter:grayscale(1) sepia(.85) saturate(2.1) hue-rotate(-12deg) brightness(.95) contrast(1.04)}
       .band-media video,.band-image,.tail-image{filter:grayscale(1) sepia(.7) saturate(1.7) hue-rotate(-12deg) brightness(.96)}
+      /* person-icon avatar placeholders (no stock faces) */
+      .quote-avatar.icon{display:flex;align-items:center;justify-content:center;background:#fcdc05!important}
+      .quote-avatar.icon svg{width:60%;height:60%;color:#141414}
+      .avatar-item.icon{display:flex;align-items:center;justify-content:center;background:#fcdc05;border:3px solid #fff;border-radius:50%;width:52px;height:52px;margin-left:-14px;box-sizing:border-box}
+      .avatar-item.icon svg{width:56%;height:56%;color:#141414}
+      .avatar-stack .avatar-item.icon:first-child{margin-left:0}
+      .member-image.icon{display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#232323,#121212 70%);width:100%;height:100%}
+      .member-image.icon svg{width:44%;height:44%;color:#fcdc05}
+      .foot-map-wrap{margin:30px 0 6px;display:flex;flex-direction:column;gap:12px}
+      .foot-map{position:relative;width:100%;height:260px;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.14)}
+      .foot-map iframe{width:100%;height:100%;border:0;display:block;filter:invert(.9) hue-rotate(180deg) saturate(.75) brightness(.95)}
+      .foot-map-link{color:#fcdc05;font-weight:600;text-decoration:none;font-size:.95rem;letter-spacing:.01em}
+      .foot-map-link:hover{text-decoration:underline}
+      #intro .head-side{flex-direction:column;gap:28px;width:100%}
+      .intro-figure{position:relative;width:100%;max-width:430px;border-radius:18px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 26px 60px rgba(20,20,20,.18)}
+      .intro-figure img{width:100%;height:100%;object-fit:cover;object-position:center}
+      .intro-figure-chip{position:absolute;left:16px;bottom:16px;background:#fcdc05;color:#141414;font-weight:700;font-size:.76rem;letter-spacing:.03em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+      @media(max-width:991px){.intro-figure{max-width:none;aspect-ratio:16/10}}
+      .ov-section{padding:clamp(72px,9vw,132px) 0;background:#faf7ee}
+      .ov-top{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,60px);align-items:end;margin-bottom:clamp(46px,5vw,72px)}
+      .ov-head .head-label{margin-bottom:20px}
+      .ov-head .section-title{margin:0;max-width:17ch}
+      .ov-aside{display:flex;flex-direction:column;gap:28px;align-items:flex-start}
+      .ov-aside .section-lead{margin:0}
+      .ov-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(20,20,20,.16)}
+      .ov-item{padding:34px 28px 36px;position:relative;border-right:1px solid rgba(20,20,20,.12);display:flex;flex-direction:column;transition:background .3s ease}
+      .ov-item:last-child{border-right:0}
+      .ov-item:hover{background:#fff}
+      .ov-item::before{content:"";position:absolute;top:-2px;left:0;width:48px;height:3px;background:#fcdc05}
+      .ov-num{font-size:.9rem;font-weight:700;color:#141414;opacity:.4;letter-spacing:.06em;margin-bottom:26px}
+      .ov-title{font-size:1.28rem;color:#141414;font-weight:700;margin:0 0 14px;line-height:1.22}
+      .ov-text{font-size:.97rem;color:#5c5c56;line-height:1.56;margin:0 0 22px}
+      .ov-tag{margin-top:auto;align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#141414;background:#fcdc05;padding:5px 11px;border-radius:999px}
+      @media(max-width:991px){.ov-top{grid-template-columns:1fr;align-items:start}.ov-head .section-title{max-width:none}.ov-grid{grid-template-columns:1fr 1fr}.ov-item{border-bottom:1px solid rgba(20,20,20,.12)}.ov-item:nth-child(even){border-right:0}}
+      @media(max-width:560px){.ov-grid{grid-template-columns:1fr}.ov-item{border-right:0!important}}
+      .dx-section{padding:clamp(66px,8vw,122px) 0;background:radial-gradient(120% 70% at 50% -10%,#191919 0%,#0d0d0d 60%)}
+      .dx-head{max-width:760px;margin:0 auto clamp(44px,5vw,66px);text-align:center}
+      .dx-head .head-label{display:inline-flex;margin:0 auto 18px}
+      .dx-head .section-title{color:#fff}
+      .dx-head .section-lead{margin:16px auto 0;max-width:600px;color:#a7a7a7}
+      .dx-head .head-label,.dx-head .head-label div{color:#fcdc05}
+      .dx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+      .dx-card{display:flex;flex-direction:column;background:linear-gradient(180deg,#1c1c1c 0%,#131313 100%);border:1px solid rgba(255,255,255,.09);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .4s ease,box-shadow .4s ease}
+      .dx-card:hover{transform:translateY(-8px);border-color:rgba(252,220,5,.55);box-shadow:0 34px 76px rgba(0,0,0,.62)}
+      .dx-media{position:relative;aspect-ratio:3/2;overflow:hidden}
+      .dx-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 52%,rgba(19,19,19,.9) 100%)}
+      .dx-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+      .dx-card:hover .dx-media img{transform:scale(1.06)}
+      .dx-count{position:absolute;top:16px;left:16px;z-index:2;background:#fcdc05;color:#141414;font-weight:700;font-size:.74rem;padding:6px 13px;border-radius:999px;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+      .dx-body{padding:28px 26px 30px;display:flex;flex-direction:column;flex:1}
+      .dx-title{font-size:1.5rem;color:#fff;margin:0 0 9px;font-weight:700;letter-spacing:-.01em}
+      .dx-rule{width:40px;height:3px;background:#fcdc05;border-radius:3px;margin:0 0 16px}
+      .dx-desc{color:#9b9b9b;font-size:.93rem;line-height:1.5;margin:0 0 20px}
+      .dx-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+      .dx-list li{display:flex;align-items:center;gap:13px;color:#e2e2e2;font-size:1rem;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+      .dx-list li:last-child{border-bottom:0}
+      .dx-list li svg{flex:none;width:24px;height:24px;padding:6px;border-radius:50%;background:rgba(252,220,5,.15);color:#fcdc05;box-sizing:border-box}
+      .dx-sep{height:1px;background:rgba(255,255,255,.1);margin:0 0 22px}
+      .dx-foot{margin-top:auto;padding-top:26px}
+      .dx-more{display:inline-flex;align-items:center;gap:9px;background:#fcdc05;color:#141414;font-weight:700;font-size:.8rem;letter-spacing:.09em;text-decoration:none;padding:13px 24px;border-radius:999px;transition:background .25s ease,gap .25s ease}
+      .dx-more:hover{background:#ffe23f;gap:14px}
+      .dx-more svg{width:14px;height:14px}
+      @media(max-width:991px){.dx-grid{grid-template-columns:1fr;max-width:440px;margin:0 auto}}
+      /* hero: align the lead with the headline (one left column) */
+      .hero-bottom-wrap{grid-template-columns:1fr!important;justify-items:start!important}
+      .hero-bottom{justify-self:start!important;grid-column:1!important;align-self:start!important;align-items:flex-start!important;max-width:640px}
+      .hero-description-wrap{text-align:left!important}
+      .hero-lead{max-width:640px}
+      .hero-title{max-width:820px}
     </style>
   </head>
   <body class="body">
@@ -153,6 +222,10 @@
               <div>Who we are</div>
               <!-- intro label -->
             </div>
+            <div class="intro-figure">
+              <img alt="A technician preparing a sample at God's Abode Imaging Healthcare" loading="lazy" src="../wp-content/uploads/2026/11/banner1-1600.jpg"/>
+              <div class="intro-figure-chip">In association with Medanta Labs</div>
+            </div>
           </div>
           <div data-scroll="fade-in" class="head-main is-centered">
             <h2 class="section-title">A diagnostic centre built around you.</h2>
@@ -162,26 +235,126 @@
         </div>
       </div>
     </section>
-    <section id="departments" class="section capabilities">
+    <section id="departments" class="ov-section">
       <div class="base-container">
-        <div class="sticky-grid">
-          <div class="sticky-side">
-            <div data-scroll="fade-in" class="sticky-inner">
-              <h2 class="section-title">Four departments, one address.</h2>
-              <p class="section-lead">Radiology, cardiology, neurology and specialist reporting — all on the first floor of Oodles Skywalk, in association with Medanta Labs. 17 tests, no running between centres.</p>
-              <div class="head-actions tablet-hidden"><a class="btn" href="https://wa.me/919311344414"><div class="btn-label dark">Book a test</div><span class="btn-corner"><img alt="Icon" class="corner-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad6065fce7c292ef8077902_corner-navy.svg"/><img alt="Icon" class="corner-svg is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad60661d18f10ccdf4b77ae_corner-navy-hover.svg"/></span><span class="btn-icon"><img alt="Icon" class="icon-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="Icon" class="icon-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><span class="icon-arrows"><span class="icon-arrow first"><img alt="Icon" class="arrow-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5c4ad0032b148e8a5b_arrow-right-white.svg"/></span><span class="icon-arrow arrow-next"><img alt="Icon" class="arrow-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5c4ad0032b148e8a5b_arrow-right-white.svg"/></span></span></span></a></div>
+        <div class="ov-top">
+          <div data-scroll="fade-in" class="ov-head">
+            <div class="head-label">
+              <div>Why choose us</div>
+            </div>
+            <h2 class="section-title">Every scan your doctor orders, under one roof.</h2>
+          </div>
+          <div data-scroll="fade-in" class="ov-aside">
+            <p class="section-lead">From your doctor's slip to a clear report, we keep the whole process in one place — the right machines, trained hands and specialist sign-off — so you get answers you and your doctor can rely on.</p>
+            <div class="head-actions"><a class="btn" href="https://wa.me/919311344414"><div class="btn-label dark">Book a test</div><span class="btn-corner"><img alt="Icon" class="corner-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad6065fce7c292ef8077902_corner-navy.svg"/><img alt="Icon" class="corner-svg is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad60661d18f10ccdf4b77ae_corner-navy-hover.svg"/></span><span class="btn-icon"><img alt="Icon" class="icon-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="Icon" class="icon-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><span class="icon-arrows"><span class="icon-arrow first"><img alt="Icon" class="arrow-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5c4ad0032b148e8a5b_arrow-right-white.svg"/></span><span class="icon-arrow arrow-next"><img alt="Icon" class="arrow-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5c4ad0032b148e8a5b_arrow-right-white.svg"/></span></span></span></a></div>
+          </div>
+        </div>
+        <div class="ov-grid">
+          <div data-scroll="fade-in" class="ov-item">
+            <div class="ov-num">01</div>
+            <h3 class="ov-title">Calibrated, modern machines</h3>
+            <p class="ov-text">Imaging, cardiac and neuro equipment kept calibrated and serviced, and operated by trained technologists — so your scan is done right the first time.</p>
+            <span class="ov-tag">Trained technologists</span>
+          </div>
+          <div data-scroll="fade-in" class="ov-item">
+            <div class="ov-num">02</div>
+            <h3 class="ov-title">Specialist-reviewed reports</h3>
+            <p class="ov-text">Every scan and test is read and signed by a qualified specialist, in association with Medanta Labs — not just a machine printout you're left to decode.</p>
+            <span class="ov-tag">In assoc. with Medanta Labs</span>
+          </div>
+          <div data-scroll="fade-in" class="ov-item">
+            <div class="ov-num">03</div>
+            <h3 class="ov-title">Reports when you need them</h3>
+            <p class="ov-text">Clear, doctor-ready reports delivered on WhatsApp the same or next day, so your treatment never has to wait on paperwork.</p>
+            <span class="ov-tag">Same / next-day</span>
+          </div>
+          <div data-scroll="fade-in" class="ov-item">
+            <div class="ov-num">04</div>
+            <h3 class="ov-title">Everything in one visit</h3>
+            <p class="ov-text">17 tests on a single floor of Oodles Skywalk — book once, finish most in one visit, with no running between centres across the city.</p>
+            <span class="ov-tag">17 tests, one floor</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="complete-diagnostics" class="dx-section">
+      <div class="base-container">
+        <div data-scroll="fade-in" class="dx-head">
+          <div class="head-label">
+            <div>Complete diagnostics</div>
+          </div>
+          <h2 class="section-title">Every test, grouped by department.</h2>
+          <p class="section-lead">17 tests across radiology, cardiology and neurology — carried out on calibrated machines and reviewed by specialists, all on the first floor of Oodles Skywalk.</p>
+        </div>
+        <div class="dx-grid">
+          <div data-scroll="fade-in" class="dx-card">
+            <div class="dx-media">
+              <span class="dx-count">5 Tests</span>
+              <img alt="Radiology and ultrasound at God's Abode Imaging Healthcare" class="dx-img" loading="lazy" src="../wp-content/uploads/2026/12/Ultrasound.png"/>
+            </div>
+            <div class="dx-body">
+              <h3 class="dx-title">Radiology</h3>
+              <div class="dx-rule"></div>
+              <p class="dx-desc">Imaging and ultrasound for everyday diagnosis, screening and follow-up.</p>
+              <ul class="dx-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Ultrasound</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Digital X-Rays</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>HSG</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>FibroScan</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Uroflowmetry</li>
+              </ul>
+              <div class="dx-foot">
+                <div class="dx-sep"></div>
+                <a class="dx-more" href="https://wa.me/919311344414">READ MORE <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
             </div>
           </div>
-          <div class="w-dyn-list">
-            <div role="list" class="sticky-list w-dyn-items">
-              <div data-scroll="fade-in" role="listitem" class="w-dyn-item"><a class="cap-item w-inline-block" href="#departments"><div class="cap-media"><img alt="Ultrasound and digital X-ray at God's Abode Imaging" class="cap-image" loading="lazy" src="../wp-content/uploads/2026/12/Ultrasound.png"/></div><div class="cap-body"><div class="cap-index">01.</div><h3 class="cap-title">Radiology &amp; ultrasound</h3><p class="cap-text">Ultrasound, digital X-rays, HSG, FibroScan and uroflowmetry — on calibrated machines, read by experienced radiologists.</p></div></a></div>
-              <div data-scroll="fade-in" role="listitem" class="w-dyn-item"><a class="cap-item w-inline-block" href="#departments"><div class="cap-media"><img alt="Image" class="cap-image" loading="lazy" sizes="100vw" src="../wp-content/uploads/2026/12/ECHO1.png" srcset="../wp-content/uploads/2026/12/ECHO1.png 500w, ../wp-content/uploads/2026/12/ECHO1.png 800w, ../wp-content/uploads/2026/12/ECHO1.png 1080w, ../wp-content/uploads/2026/12/ECHO1.png 1600w, ../wp-content/uploads/2026/12/ECHO1.png 2000w"/></div><div class="cap-body"><div class="cap-index">02.</div><h3 class="cap-title">Cardiology &amp; chest</h3><p class="cap-text">ECG, ECHO, Stress ECHO, TMT, DSE, Holter, ABP monitoring and PFT — the full cardiac and chest work-up, reported quickly.</p></div></a></div>
-              <div data-scroll="fade-in" role="listitem" class="w-dyn-item"><a class="cap-item w-inline-block" href="#departments"><div class="cap-media"><img alt="Image" class="cap-image" loading="lazy" sizes="100vw" src="../wp-content/uploads/2026/12/EEG.png" srcset="../wp-content/uploads/2026/12/EEG.png 500w, ../wp-content/uploads/2026/12/EEG.png 800w, ../wp-content/uploads/2026/12/EEG.png 1080w, ../wp-content/uploads/2026/12/EEG.png 1600w, ../wp-content/uploads/2026/12/EEG.png 2000w"/></div><div class="cap-body"><div class="cap-index">03.</div><h3 class="cap-title">Neurology &amp; nerve</h3><p class="cap-text">EEG, NCV, EMG and sleep studies for the brain and nervous system, carried out and reviewed by specialists.</p></div></a></div>
-              <div data-scroll="fade-in" role="listitem" class="w-dyn-item"><a class="cap-item w-inline-block" href="#departments"><div class="cap-media"><img alt="Image" class="cap-image" loading="lazy" src="../wp-content/uploads/2026/11/banner1-1600.jpg"/></div><div class="cap-body"><div class="cap-index">04.</div><h3 class="cap-title">Reports &amp; second opinion</h3><p class="cap-text">Clear, specialist-reviewed reports in association with Medanta Labs — delivered on WhatsApp the same or next day, ready for your doctor.</p></div></a></div>
+          <div data-scroll="fade-in" class="dx-card">
+            <div class="dx-media">
+              <span class="dx-count">8 Tests</span>
+              <img alt="Cardiology and chest tests at God's Abode Imaging Healthcare" class="dx-img" loading="lazy" src="../wp-content/uploads/2026/12/ECHO1.png"/>
             </div>
-            <div role="navigation" aria-label="List" class="w-pagination-wrapper"></div>
+            <div class="dx-body">
+              <h3 class="dx-title">Cardiology</h3>
+              <div class="dx-rule"></div>
+              <p class="dx-desc">A complete cardiac and chest work-up, from first ECG to final report.</p>
+              <ul class="dx-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>ECG</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>ECHO</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Stress ECHO</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>TMT</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>DSE</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Holter Monitoring</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>ABP Monitoring</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>PFT</li>
+              </ul>
+              <div class="dx-foot">
+                <div class="dx-sep"></div>
+                <a class="dx-more" href="https://wa.me/919311344414">READ MORE <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
           </div>
-          <div data-scroll="fade-in" class="head-actions tablet"><a class="btn" href="#departments"><div class="btn-label dark">Book a test</div><span class="btn-corner"><img alt="Icon" class="corner-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad6065fce7c292ef8077902_corner-navy.svg"/><img alt="Icon" class="corner-svg is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad60661d18f10ccdf4b77ae_corner-navy-hover.svg"/></span><span class="btn-icon"><img alt="Icon" class="icon-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="Icon" class="icon-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><span class="icon-arrows"><span class="icon-arrow first"><img alt="Icon" class="arrow-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5c4ad0032b148e8a5b_arrow-right-white.svg"/></span><span class="icon-arrow arrow-next"><img alt="Icon" class="arrow-svg" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5c4ad0032b148e8a5b_arrow-right-white.svg"/></span></span></span></a></div>
+          <div data-scroll="fade-in" class="dx-card">
+            <div class="dx-media">
+              <span class="dx-count">4 Tests</span>
+              <img alt="Neurology and nerve tests at God's Abode Imaging Healthcare" class="dx-img" loading="lazy" src="../wp-content/uploads/2026/12/EEG.png"/>
+            </div>
+            <div class="dx-body">
+              <h3 class="dx-title">Neurology</h3>
+              <div class="dx-rule"></div>
+              <p class="dx-desc">Brain, nerve and sleep studies, carried out and read by specialists.</p>
+              <ul class="dx-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>NCV</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>EEG</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>EMG</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Sleep Study</li>
+              </ul>
+              <div class="dx-foot">
+                <div class="dx-sep"></div>
+                <a class="dx-more" href="https://wa.me/919311344414">READ MORE <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -252,19 +425,19 @@
               <div class="member-mask w-slider-mask">
                 <div class="member w-slide">
                   <div class="member-media">
-                    <img alt="Dr. Anjali Mehra, Consultant Radiologist, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfbefc1666713b8bcebad_amara-okonjo.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfbefc1666713b8bcebad_amara-okonjo-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfbefc1666713b8bcebad_amara-okonjo.webp 800w"/>
+                    <div class="member-image icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                     <div class="member-plate">
                       <div class="member-id">
-                        <h3 class="member-name">Dr. Anjali Mehra</h3>
+                        <h3 class="member-name">Dr. Arjun Nair</h3>
                         <div class="member-role">Consultant Radiologist</div>
                       </div>
-                      <a aria-label="Dr. Anjali Mehra on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
+                      <a aria-label="Dr. Arjun Nair on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
                     </div>
                   </div>
                 </div>
                 <div class="member w-slide">
                   <div class="member-media">
-                    <img alt="Dr. Rohit Verma, Consultant Cardiologist, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc0330f2704b9d71293f_tomas-lindqvist.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc0330f2704b9d71293f_tomas-lindqvist-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc0330f2704b9d71293f_tomas-lindqvist.webp 800w"/>
+                    <div class="member-image icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                     <div class="member-plate">
                       <div class="member-id">
                         <h3 class="member-name">Dr. Rohit Verma</h3>
@@ -276,73 +449,25 @@
                 </div>
                 <div class="member w-slide">
                   <div class="member-media">
-                    <img alt="Dr. Neha Kapoor, Consultant Sonologist, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaf0c45640f4354e1521_ilse-rahn.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaf0c45640f4354e1521_ilse-rahn-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaf0c45640f4354e1521_ilse-rahn.webp 800w"/>
+                    <div class="member-image icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                     <div class="member-plate">
                       <div class="member-id">
-                        <h3 class="member-name">Dr. Neha Kapoor</h3>
-                        <div class="member-role">Consultant Sonologist</div>
-                      </div>
-                      <a aria-label="Dr. Neha Kapoor on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="member w-slide">
-                  <div class="member-media">
-                    <img alt="Dr. Arjun Nair, Consultant Neurologist, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaf0c45640f4354e1536_rafael-soria.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaf0c45640f4354e1536_rafael-soria-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaf0c45640f4354e1536_rafael-soria.webp 800w"/>
-                    <div class="member-plate">
-                      <div class="member-id">
-                        <h3 class="member-name">Dr. Arjun Nair</h3>
+                        <h3 class="member-name">Dr. Sanjay Rao</h3>
                         <div class="member-role">Consultant Neurologist</div>
                       </div>
-                      <a aria-label="Dr. Arjun Nair on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
+                      <a aria-label="Dr. Sanjay Rao on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
                     </div>
                   </div>
                 </div>
                 <div class="member w-slide">
                   <div class="member-media">
-                    <img alt="Dr. Pooja Sharma, Senior Radiologist, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc059d6c402cfe5f504d_elena-vasquez.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc059d6c402cfe5f504d_elena-vasquez-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc059d6c402cfe5f504d_elena-vasquez.webp 800w"/>
-                    <div class="member-plate">
-                      <div class="member-id">
-                        <h3 class="member-name">Dr. Pooja Sharma</h3>
-                        <div class="member-role">Senior Radiologist</div>
-                      </div>
-                      <a aria-label="Dr. Pooja Sharma on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="member w-slide">
-                  <div class="member-media">
-                    <img alt="Dr. Karan Malhotra, Cardiac Technologist, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaacc45640f4354dedbb_hana-sato.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaacc45640f4354dedbb_hana-sato-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aeaacc45640f4354dedbb_hana-sato.webp 800w"/>
+                    <div class="member-image icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                     <div class="member-plate">
                       <div class="member-id">
                         <h3 class="member-name">Dr. Karan Malhotra</h3>
-                        <div class="member-role">Cardiac Technologist</div>
+                        <div class="member-role">Consultant Sonologist</div>
                       </div>
                       <a aria-label="Dr. Karan Malhotra on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="member w-slide">
-                  <div class="member-media">
-                    <img alt="Dr. Priya Singh, Lead Radiographer, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc087dae157855f5bee0_yara-haddad.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc087dae157855f5bee0_yara-haddad-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc087dae157855f5bee0_yara-haddad.webp 800w"/>
-                    <div class="member-plate">
-                      <div class="member-id">
-                        <h3 class="member-name">Dr. Priya Singh</h3>
-                        <div class="member-role">Lead Radiographer</div>
-                      </div>
-                      <a aria-label="Dr. Priya Singh on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="member w-slide">
-                  <div class="member-media">
-                    <img alt="Sunil Rawat, Centre Manager, at God's Abode Imaging Healthcare" class="member-image" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc0a30f2704b9d7129bc_anders-holt.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc0a30f2704b9d7129bc_anders-holt-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6addfc0a30f2704b9d7129bc_anders-holt.webp 800w"/>
-                    <div class="member-plate">
-                      <div class="member-id">
-                        <h3 class="member-name">Sunil Rawat</h3>
-                        <div class="member-role">Centre Manager</div>
-                      </div>
-                      <a aria-label="Sunil Rawat on LinkedIn" class="member-social w-inline-block" href="https://www.linkedin.com/" rel="noopener" target="_blank"><img alt="" class="social-shape" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5994d7748e21230910_btn-shape-sky-v3.svg"/><img alt="" class="social-shape is-hover" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6ad606637a88c102e0cf1188_shape-hover-soft.svg"/><img alt="" class="social-mark" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6aa25a5d3994a3cbea6c597c_linkedin-mark-white.svg"/></a>
                     </div>
                   </div>
                 </div>
@@ -372,10 +497,7 @@
               </div>
             </div>
             <div data-scroll="fade-in" class="arrow-group">
-              <div class="avatar-stack"><img alt="Patient who left a review" class="avatar-item" loading="lazy" sizes="(max-width: 1919px) 100vw, 1920px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc4753a54fe5de719ca_5d6778b409f0f777b6eeeacdcab10ad7_avatar-01.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc4753a54fe5de719ca_5d6778b409f0f777b6eeeacdcab10ad7_avatar-01-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc4753a54fe5de719ca_5d6778b409f0f777b6eeeacdcab10ad7_avatar-01-p-800.webp 800w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc4753a54fe5de719ca_5d6778b409f0f777b6eeeacdcab10ad7_avatar-01-p-1080.webp 1080w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc4753a54fe5de719ca_5d6778b409f0f777b6eeeacdcab10ad7_avatar-01-p-1600.webp 1600w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc4753a54fe5de719ca_5d6778b409f0f777b6eeeacdcab10ad7_avatar-01.webp 1920w"/><img alt="Patient who left a review" class="avatar-item" loading="lazy" sizes="(max-width: 1919px) 100vw, 1920px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aec60cb344b30c5af37d6_90a97c766b5f789666f07f222a8eed5d_avatar-02.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aec60cb344b30c5af37d6_90a97c766b5f789666f07f222a8eed5d_avatar-02-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aec60cb344b30c5af37d6_90a97c766b5f789666f07f222a8eed5d_avatar-02-p-800.webp 800w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aec60cb344b30c5af37d6_90a97c766b5f789666f07f222a8eed5d_avatar-02-p-1080.webp 1080w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aec60cb344b30c5af37d6_90a97c766b5f789666f07f222a8eed5d_avatar-02-p-1600.webp 1600w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aec60cb344b30c5af37d6_90a97c766b5f789666f07f222a8eed5d_avatar-02.webp 1920w"/><img alt="Patient who left a review" class="avatar-item" loading="lazy" sizes="100vw" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc9f9337c2a0d1bc451_315c0eb0ed959a40a639ca9d893d06a5_avatar-03.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc9f9337c2a0d1bc451_315c0eb0ed959a40a639ca9d893d06a5_avatar-03-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc9f9337c2a0d1bc451_315c0eb0ed959a40a639ca9d893d06a5_avatar-03-p-800.webp 800w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc9f9337c2a0d1bc451_315c0eb0ed959a40a639ca9d893d06a5_avatar-03-p-1080.webp 1080w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc9f9337c2a0d1bc451_315c0eb0ed959a40a639ca9d893d06a5_avatar-03-p-1600.webp 1600w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebc9f9337c2a0d1bc451_315c0eb0ed959a40a639ca9d893d06a5_avatar-03.webp 1920w"/><img alt="Patient who left a review" class="avatar-item" loading="lazy" sizes="100vw" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcb6c5e1f3f01973dfc_b31fcbdcd9b643e321285575759d0ac4_avatar-04.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcb6c5e1f3f01973dfc_b31fcbdcd9b643e321285575759d0ac4_avatar-04-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcb6c5e1f3f01973dfc_b31fcbdcd9b643e321285575759d0ac4_avatar-04-p-800.webp 800w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcb6c5e1f3f01973dfc_b31fcbdcd9b643e321285575759d0ac4_avatar-04-p-1080.webp 1080w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcb6c5e1f3f01973dfc_b31fcbdcd9b643e321285575759d0ac4_avatar-04-p-1600.webp 1600w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcb6c5e1f3f01973dfc_b31fcbdcd9b643e321285575759d0ac4_avatar-04.webp 1920w"/><img alt="Patient who left a review" class="avatar-item" loading="lazy" sizes="(max-width: 1919px) 100vw, 1920px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcd764d377fba6364fc_69f7244bae7e9867aa83b712bd08d6c4_avatar-05.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcd764d377fba6364fc_69f7244bae7e9867aa83b712bd08d6c4_avatar-05-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcd764d377fba6364fc_69f7244bae7e9867aa83b712bd08d6c4_avatar-05-p-800.webp 800w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcd764d377fba6364fc_69f7244bae7e9867aa83b712bd08d6c4_avatar-05-p-1080.webp 1080w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcd764d377fba6364fc_69f7244bae7e9867aa83b712bd08d6c4_avatar-05-p-1600.webp 1600w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcd764d377fba6364fc_69f7244bae7e9867aa83b712bd08d6c4_avatar-05.webp 1920w"/><img alt="Patient who left a review" class="avatar-item" loading="lazy" sizes="(max-width: 1919px) 100vw, 1920px" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcfc1942eee26c3ac66_0abf557b9db2fbf988aa8d27704795ff_avatar-06.webp" srcset="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcfc1942eee26c3ac66_0abf557b9db2fbf988aa8d27704795ff_avatar-06-p-500.webp 500w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcfc1942eee26c3ac66_0abf557b9db2fbf988aa8d27704795ff_avatar-06-p-800.webp 800w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcfc1942eee26c3ac66_0abf557b9db2fbf988aa8d27704795ff_avatar-06-p-1080.webp 1080w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcfc1942eee26c3ac66_0abf557b9db2fbf988aa8d27704795ff_avatar-06-p-1600.webp 1600w, _external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6a9aebcfc1942eee26c3ac66_0abf557b9db2fbf988aa8d27704795ff_avatar-06.webp 1920w"/></div>
-              <div class="rating-row">
-                <div class="rating-stars"><img alt="Icon" class="rating-star" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5a712c05163f8fefe6_star-accent-v3.svg"/><img alt="Icon" class="rating-star" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5a712c05163f8fefe6_star-accent-v3.svg"/><img alt="Icon" class="rating-star" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5a712c05163f8fefe6_star-accent-v3.svg"/><img alt="Icon" class="rating-star" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5a712c05163f8fefe6_star-accent-v3.svg"/><img alt="Icon" class="rating-star" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4b/6adf3c5a712c05163f8fefe6_star-accent-v3.svg"/></div>
-                <div class="rating-text">5.0 average Google rating</div>
+              <div class="avatar-stack"><div class="avatar-item icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div><div class="avatar-item icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div><div class="avatar-item icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div><div class="avatar-item icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div><div class="avatar-item icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div><div class="avatar-item icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div></div>
               </div>
             </div>
           </div>
@@ -386,10 +508,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f410_6a9aebd2b27efdfc51d025a0_avatar-08.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Shikha Sharma</div>
                           <div class="quote-org">Google review</div>
@@ -401,10 +520,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f41d_6a9aebd1af7337ab99ac6a82_avatar-07.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Rajiv Sharma</div>
                           <div class="quote-org">Google review</div>
@@ -416,10 +532,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f41a_6a9aebcfc1942eee26c3ac66_avatar-06.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Gunjan Kukreja</div>
                           <div class="quote-org">Google review</div>
@@ -431,10 +544,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f416_6a9aebcd764d377fba6364fc_avatar-05.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Amit Khanna</div>
                           <div class="quote-org">Google review</div>
@@ -450,10 +560,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f410_6a9aebd2b27efdfc51d025a0_avatar-08.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Shikha Sharma</div>
                           <div class="quote-org">Google review</div>
@@ -465,10 +572,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f41d_6a9aebd1af7337ab99ac6a82_avatar-07.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Rajiv Sharma</div>
                           <div class="quote-org">Google review</div>
@@ -480,10 +584,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f41a_6a9aebcfc1942eee26c3ac66_avatar-06.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Gunjan Kukreja</div>
                           <div class="quote-org">Google review</div>
@@ -495,10 +596,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f416_6a9aebcd764d377fba6364fc_avatar-05.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Amit Khanna</div>
                           <div class="quote-org">Google review</div>
@@ -516,10 +614,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f408_6a9aebcb6c5e1f3f01973dfc_avatar-04.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Meena Gupta</div>
                           <div class="quote-org">Google review</div>
@@ -531,10 +626,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f413_6a9aebc9f9337c2a0d1bc451_avatar-03.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Sandeep Yadav</div>
                           <div class="quote-org">Google review</div>
@@ -546,10 +638,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f420_6a9aec60cb344b30c5af37d6_avatar-02.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Ritu Aggarwal</div>
                           <div class="quote-org">Google review</div>
@@ -561,10 +650,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f404_6a9aebc4753a54fe5de719ca_avatar-01.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Vikram Chauhan</div>
                           <div class="quote-org">Google review</div>
@@ -580,10 +666,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f408_6a9aebcb6c5e1f3f01973dfc_avatar-04.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Meena Gupta</div>
                           <div class="quote-org">Google review</div>
@@ -595,10 +678,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f413_6a9aebc9f9337c2a0d1bc451_avatar-03.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Sandeep Yadav</div>
                           <div class="quote-org">Google review</div>
@@ -610,10 +690,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f420_6a9aec60cb344b30c5af37d6_avatar-02.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Ritu Aggarwal</div>
                           <div class="quote-org">Google review</div>
@@ -625,10 +702,7 @@
                   <div role="listitem" class="w-dyn-item">
                     <div class="quote-card">
                       <div class="quote-head">
-                        <div class="quote-avatar">
-                          <img alt="Image" class="avatar-image" loading="lazy" src="_external/cdn.prod.website-files.com/6a9a6d18edf06ba60c856d4c/6aa168979c4b818c3e68f404_6a9aebc4753a54fe5de719ca_avatar-01.jpeg"/>
-                          <div class="avatar-overlay"></div>
-                        </div>
+                        <div class="quote-avatar icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2.1c-5.1 0-9.2 3.1-9.2 7v.9h18.4v-.9c0-3.9-4.1-7-9.2-7Z"/></svg></div>
                         <div class="quote-id">
                           <div class="quote-name">Vikram Chauhan</div>
                           <div class="quote-org">Google review</div>
@@ -731,12 +805,18 @@
             </div>
             <div data-scroll="fade-in" id="w-node-_5e51ee9c-7f87-2085-d80a-4726305f7959-305f7924" class="foot-col">
               <h2 class="foot-heading">Visit us</h2>
-              <a class="foot-link" href="https://www.google.com/maps?q=Oodles+Skywalk+Sector+83+Gurugram" target="_blank">Mon – Sat · 9 AM – 5 PM</a><a class="foot-link" href="https://www.google.com/maps?q=Oodles+Skywalk+Sector+83+Gurugram" target="_blank">Sunday · Closed</a><a class="foot-link" href="https://www.google.com/maps?q=Oodles+Skywalk+Sector+83+Gurugram" target="_blank">Oodles Skywalk, Sector 83 — Maps</a><a class="foot-link" href="https://wa.me/919311344414">Book on WhatsApp</a>
+              <a class="foot-link" href="https://www.google.com/maps?ll=28.397409,76.964039&amp;z=16&amp;t=m&amp;hl=en&amp;gl=IN&amp;mapclient=embed&amp;cid=11914152355130063309" target="_blank" rel="noopener">Mon – Sat · 9 AM – 5 PM</a><a class="foot-link" href="https://www.google.com/maps?ll=28.397409,76.964039&amp;z=16&amp;t=m&amp;hl=en&amp;gl=IN&amp;mapclient=embed&amp;cid=11914152355130063309" target="_blank" rel="noopener">Sunday · Closed</a><a class="foot-link" href="https://www.google.com/maps?ll=28.397409,76.964039&amp;z=16&amp;t=m&amp;hl=en&amp;gl=IN&amp;mapclient=embed&amp;cid=11914152355130063309" target="_blank" rel="noopener">Oodles Skywalk, Sector 83 — Maps</a><a class="foot-link" href="https://wa.me/919311344414">Book on WhatsApp</a>
             </div>
             <div data-scroll="fade-in" id="w-node-_5e51ee9c-7f87-2085-d80a-4726305f7964-305f7924" class="foot-col last">
               <h2 class="foot-heading">Contact</h2>
-              <a class="foot-link" href="mailto:info@godsabodeimaging.com">info@godsabodeimaging.com</a><a class="foot-link" href="tel:+919311344414">+91 93113 44414</a><a class="foot-link address" href="https://www.google.com/maps?q=Oodles+Skywalk+Sector+83+Gurugram" target="_blank">First Floor, Oodles Skywalk, Sector 83, Gurugram 122004</a>
+              <a class="foot-link" href="mailto:godsabodeimaging@gmail.com">godsabodeimaging@gmail.com</a><a class="foot-link" href="tel:+919311344414">+91 93113 44414</a><a class="foot-link address" href="https://www.google.com/maps?ll=28.397409,76.964039&amp;z=16&amp;t=m&amp;hl=en&amp;gl=IN&amp;mapclient=embed&amp;cid=11914152355130063309" target="_blank" rel="noopener">Oodles Skywalk, Unit no F192,193,194,196, 1st Floor, The Commercial Complex, Sector 83, Gurugram, Haryana 122004</a>
             </div>
+          </div>
+          <div data-scroll="fade-in" class="foot-map-wrap">
+            <div class="foot-map">
+              <iframe title="God's Abode Imaging Healthcare — Oodles Skywalk, Sector 83, Gurugram" src="https://maps.google.com/maps?q=28.397409,76.964039&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <a class="foot-map-link" href="https://www.google.com/maps?ll=28.397409,76.964039&amp;z=16&amp;t=m&amp;hl=en&amp;gl=IN&amp;mapclient=embed&amp;cid=11914152355130063309" target="_blank" rel="noopener">Open in Google Maps →</a>
           </div>
           <div data-scroll="fade-in" class="tail-rule hidden"></div>
           <div data-scroll="fade-in" class="foot-sign">
