@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>God's Abode Imaging Healthcare — Diagnostic Centre, Sector 83 Gurugram</title>
+<meta name="description" content="Ultrasound, X-ray, cardiac and neuro diagnostics at Oodles Skywalk, Sector 83, Gurugram. 17 tests under one roof, reported in association with Medanta Labs."/>
+<link rel="icon" type="image/png" sizes="32x32" href="../wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-11-12-at-1.05.01-PM-1-32x32.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --ink:#121210; --mut:#5e5c53; --paper:#f3efe3; --paper2:#eae5d5; --card:#ffffff; --line:#e3ddcc;
+    --gold:#fcdc05; --gold2:#ffe95c; --gold-deep:#e5c400; --gold-ink:#6f5d00; --black:#131210;
+    --r:26px; --shadow:0 20px 50px -26px rgba(20,18,12,.3);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{text-decoration:none;color:inherit}
+  h1,h2,h3,h4,.gro{font-family:'Space Grotesk',sans-serif}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 26px}
+  .reveal{opacity:0;transform:translateY(28px) scale(.99);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;border-radius:14px;padding:14px 22px;transition:transform .15s,background .2s;border:none;cursor:pointer}
+  .btn svg{width:17px;height:17px}
+  .b-black{background:var(--black);color:#fff}.b-black:hover{transform:translateY(-2px)}
+  .b-gold{background:var(--gold);color:var(--ink)}.b-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+  .b-wht{background:#fff;border:1.5px solid var(--line);color:var(--ink)}.b-wht:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .ey{display:inline-block;font-family:'Space Grotesk';font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);background:#fff;border:1px solid var(--line);padding:8px 15px;border-radius:999px}
+  h2.big{font-family:'Space Grotesk';font-size:clamp(30px,4.4vw,52px);font-weight:700;letter-spacing:-.02em;line-height:1.04}
+
+  /* header */
+  header{position:sticky;top:14px;z-index:60;margin:14px auto 0;max-width:1240px;padding:0 26px}
+  .nav{background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;display:flex;align-items:center;gap:26px;height:66px;padding:0 14px 0 18px;box-shadow:var(--shadow)}
+  .brand{display:flex;align-items:center;gap:11px;margin-right:auto}
+  .brand img{width:42px;height:42px;object-fit:contain}
+  .brand b{font-family:'Space Grotesk';font-weight:700;font-size:15px;line-height:1.1;display:block}
+  .brand small{font-size:11px;color:var(--mut)}
+  .menu{display:flex;gap:24px;font-size:14.5px;font-weight:500}
+  .menu a:hover{color:var(--gold-ink)}
+  @media(max-width:1000px){.menu,.nav .b-gold{display:none}}
+
+  /* BENTO HERO */
+  .hero{padding:26px 0 50px}
+  .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:168px 168px 168px 168px;gap:16px}
+  .tile{border-radius:var(--r);overflow:hidden;position:relative}
+  .t-head{grid-column:1/3;grid-row:1/3;background:var(--black);color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:space-between}
+  .t-head .loc{font-family:'Space Grotesk';font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+  .t-head h1{font-size:clamp(30px,3.6vw,50px);font-weight:700;letter-spacing:-.02em;line-height:1.02}
+  .t-head h1 .g{color:var(--gold)}
+  .t-img{grid-column:3/5;grid-row:1/4;background:#ddd}
+  .t-img img{width:100%;height:100%;object-fit:cover}
+  .t-stat{grid-column:1/2;grid-row:3/4;background:var(--gold);padding:24px;display:flex;flex-direction:column;justify-content:center}
+  .t-stat b{font-family:'Space Grotesk';font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1}
+  .t-stat span{font-size:12.5px;font-weight:600;margin-top:4px}
+  .t-rate{grid-column:2/3;grid-row:3/4;background:#fff;border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;justify-content:center}
+  .t-rate .s{color:#e8aa00;letter-spacing:2px;font-size:15px}
+  .t-rate b{font-family:'Space Grotesk';font-size:24px;font-weight:700;margin-top:4px}
+  .t-rate span{font-size:12px;color:var(--mut)}
+  .t-cta{grid-column:1/3;grid-row:4/5;background:var(--gold);padding:26px 30px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .t-cta .txt b{font-family:'Space Grotesk';font-size:19px;font-weight:700;display:block}
+  .t-cta .txt span{font-size:13px}
+  .t-cta .go{width:52px;height:52px;border-radius:50%;background:var(--black);display:flex;align-items:center;justify-content:center;flex:0 0 52px;transition:transform .2s}
+  .t-cta:hover .go{transform:rotate(-45deg)}
+  .t-cta .go svg{width:22px;height:22px;stroke:var(--gold)}
+  .t-med{grid-column:3/5;grid-row:4/5;background:var(--black);color:#fff;padding:26px 30px;display:flex;align-items:center;gap:16px}
+  .t-med img{width:46px;height:46px;border-radius:10px;background:#fff;padding:4px;object-fit:contain}
+  .t-med b{font-family:'Space Grotesk';font-size:15px;display:block}
+  .t-med span{font-size:12.5px;color:#b7b4a8}
+  .t-med .mark{margin-left:auto;color:var(--gold);font-size:22px}
+  @media(max-width:880px){
+    .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:14px}
+    .t-head{grid-column:1/3;grid-row:auto;min-height:260px}
+    .t-img{grid-column:1/3;grid-row:auto;min-height:300px}
+    .t-stat{grid-column:1/2;grid-row:auto;min-height:140px}
+    .t-rate{grid-column:2/3;grid-row:auto;min-height:140px}
+    .t-cta{grid-column:1/3;grid-row:auto}
+    .t-med{grid-column:1/3;grid-row:auto}
+  }
+
+  /* marquee */
+  .strip{background:var(--black);color:#fff;overflow:hidden;border-radius:18px;margin:0 26px}
+  .strip-in{max-width:1240px;margin:0 auto}
+  .track{display:flex;white-space:nowrap;padding:15px 0;animation:scroll 30s linear infinite;font-family:'Space Grotesk';font-weight:600;font-size:14px;letter-spacing:.04em}
+  .track span{color:#cfccbf;padding:0}
+  .track span i{color:var(--gold);font-style:normal;padding:0 22px}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  section.pad{padding:84px 0}
+  .head{max-width:640px;margin-bottom:48px}
+  .head.ctr{margin:0 auto 48px;text-align:center}
+  .head h2{margin-top:16px}
+  .head p{color:var(--mut);margin-top:14px;font-size:16.5px}
+
+  /* departments bento-ish */
+  .depts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .dc{border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .25s}
+  .dc:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .dc .ph{aspect-ratio:16/10;overflow:hidden;position:relative}
+  .dc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .dc:hover .ph img{transform:scale(1.06)}
+  .dc .ph .n{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--ink);font-family:'Space Grotesk';font-weight:700;font-size:12px;padding:6px 12px;border-radius:999px}
+  .dc .bd{padding:26px}
+  .dc h3{font-family:'Space Grotesk';font-size:23px;font-weight:700;letter-spacing:-.01em}
+  .dc .ts{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 18px}
+  .dc .ts span{font-size:13px;font-weight:500;background:var(--paper);border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+  .dc .go{display:inline-flex;align-items:center;gap:8px;font-family:'Space Grotesk';font-weight:600;font-size:14.5px;color:var(--gold-ink)}
+  .dc .go svg{width:15px;height:15px;stroke:var(--gold-ink)}
+  @media(max-width:860px){.depts{grid-template-columns:1fr}}
+
+  /* stats black band */
+  .band{background:var(--black);color:#fff;border-radius:var(--r);margin:0 26px;padding:60px 40px;position:relative;overflow:hidden}
+  .band-in{max-width:1180px;margin:0 auto;position:relative;z-index:2}
+  .band::before{content:"";position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(252,220,5,.28),transparent 65%)}
+  .band h2{color:#fff;text-align:center;max-width:620px;margin:0 auto 44px}
+  .band h2 em{font-style:normal;color:var(--gold)}
+  .bst{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .bst .x{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:28px 20px;text-align:center}
+  .bst .x b{font-family:'Space Grotesk';font-size:clamp(34px,4.4vw,52px);font-weight:700;color:var(--gold);display:block;line-height:1}
+  .bst .x span{font-size:13px;color:#b7b4a8;margin-top:10px;display:block}
+  @media(max-width:860px){.bst{grid-template-columns:repeat(2,1fr);gap:14px}}
+
+  /* gallery */
+  .cats{display:flex;gap:9px;justify-content:center;margin-bottom:34px;flex-wrap:wrap}
+  .cat{font-family:'Space Grotesk';font-weight:600;font-size:13.5px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--mut)}
+  .cat.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .gg{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+  .gi{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .18s,box-shadow .25s}
+  .gi:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .gi img{aspect-ratio:1/1;object-fit:cover;width:100%}
+  .gi .l{padding:11px 13px;font-family:'Space Grotesk';font-weight:600;font-size:13px}
+  .gi .l small{display:block;font-weight:500;font-size:10.5px;color:var(--gold-ink);text-transform:uppercase;letter-spacing:.04em;margin-top:2px;font-family:'Inter'}
+  @media(max-width:1000px){.gg{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:560px){.gg{grid-template-columns:repeat(2,1fr)}}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .stp{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px 28px}
+  .stp .n{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;background:var(--gold);font-family:'Space Grotesk';font-weight:700;font-size:18px;margin-bottom:16px}
+  .stp h4{font-family:'Space Grotesk';font-size:19px;font-weight:700}
+  .stp p{color:var(--mut);font-size:14.5px;margin-top:8px}
+  @media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+  /* testimonials */
+  .tg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .tc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column}
+  .tc .s{color:#e8aa00;letter-spacing:2px}
+  .tc p{font-size:15px;margin:14px 0 18px;line-height:1.6}
+  .tc .w{display:flex;align-items:center;gap:12px;margin-top:auto}
+  .tc .av{width:44px;height:44px;border-radius:14px;background:var(--gold);color:var(--ink);font-family:'Space Grotesk';font-weight:700;display:flex;align-items:center;justify-content:center}
+  .tc .w b{font-size:14px}.tc .w small{display:block;color:var(--mut);font-size:12px}
+  @media(max-width:860px){.tg{grid-template-columns:1fr}}
+
+  /* final cta tile */
+  .final{padding:30px 0 70px}
+  .fcard{background:var(--gold);border-radius:30px;padding:60px 48px;position:relative;overflow:hidden;text-align:center}
+  .fcard::before{content:"";position:absolute;left:-80px;bottom:-120px;width:320px;height:320px;border-radius:50%;border:34px solid rgba(19,18,16,.07)}
+  .fcard::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.3)}
+  .fcard .in{position:relative;z-index:2}
+  .fcard h2{font-family:'Space Grotesk';font-size:clamp(30px,4.6vw,56px);font-weight:700;letter-spacing:-.02em;line-height:1.02}
+  .fcard .tel{font-family:'Space Grotesk';font-weight:700;font-size:clamp(24px,3.4vw,38px);display:inline-block;margin:18px 0 6px}
+  .fcard p{font-size:15px}
+  .fcard .acts{display:flex;gap:12px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+
+  footer{background:var(--black);color:#b7b4a8;padding:60px 0 0}
+  .ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:38px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .fb{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .fb img{width:46px;height:46px;border-radius:11px;background:#fff;padding:4px;object-fit:contain}
+  .fb b{font-family:'Space Grotesk';color:#fff;font-weight:700;font-size:15px;display:block}
+  .fb small{font-size:11px;color:#8a877c}
+  .fcol p{font-size:14px;line-height:1.7}
+  .fcol h5{color:#fff;font-family:'Space Grotesk';font-size:13.5px;font-weight:600;margin-bottom:15px;text-transform:uppercase;letter-spacing:.03em}
+  .fcol a{display:block;padding:7px 0;color:#b7b4a8;font-size:14px}.fcol a:hover{color:var(--gold)}
+  .frow{display:flex;justify-content:space-between;font-size:13.5px;padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+  .frow b{color:#fff;font-weight:500}
+  .fbot{display:flex;justify-content:space-between;padding:22px 0;font-size:13px;color:#8a877c;flex-wrap:wrap;gap:12px}
+  @media(max-width:900px){.ft{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#top"><img src="../wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-11-12-at-1.05.01-PM-1-270x270.png" alt="God's Abode Imaging Healthcare logo"/><span><b>God's Abode</b><small>Imaging Healthcare</small></span></a>
+    <nav class="menu"><a href="#departments">Departments</a><a href="#tests">Tests</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <a class="btn b-gold" href="https://wa.me/919311344414">Book now</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- BENTO HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="bento reveal">
+        <div class="tile t-head">
+          <span class="loc">Diagnostic Centre · Sector 83, Gurugram</span>
+          <h1>Scans, tests &amp;<br/><span class="g">answers</span> — all<br/>under one roof.</h1>
+        </div>
+        <div class="tile t-img"><img src="../wp-content/uploads/2026/11/banner1-1600.jpg" alt="Diagnostic testing at God's Abode Imaging Healthcare"/></div>
+        <div class="tile t-stat"><b>25,000+</b><span>Happy patients</span></div>
+        <div class="tile t-rate"><div class="s">★★★★★</div><b>5.0</b><span>Google rating</span></div>
+        <a class="tile t-cta" href="https://wa.me/919311344414">
+          <div class="txt"><b>Book on WhatsApp</b><span>17 tests · reports same / next day</span></div>
+          <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <div class="tile t-med">
+          <img src="../wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-11-12-at-1.05.01-PM-1-270x270.png" alt=""/>
+          <div><b>Medanta Labs</b><span>Reporting partner</span></div>
+          <span class="mark">★</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- marquee -->
+  <div class="strip"><div class="strip-in"><div class="track">
+    <span>Ultrasound<i>◆</i>Digital X-Ray<i>◆</i>HSG<i>◆</i>FibroScan<i>◆</i>Uroflowmetry<i>◆</i>ECG<i>◆</i>ECHO<i>◆</i>Stress ECHO<i>◆</i>TMT<i>◆</i>DSE<i>◆</i>Holter<i>◆</i>ABP<i>◆</i>PFT<i>◆</i>NCV<i>◆</i>EEG<i>◆</i>EMG<i>◆</i>Sleep Study<i>◆</i></span>
+    <span aria-hidden="true">Ultrasound<i>◆</i>Digital X-Ray<i>◆</i>HSG<i>◆</i>FibroScan<i>◆</i>Uroflowmetry<i>◆</i>ECG<i>◆</i>ECHO<i>◆</i>Stress ECHO<i>◆</i>TMT<i>◆</i>DSE<i>◆</i>Holter<i>◆</i>ABP<i>◆</i>PFT<i>◆</i>NCV<i>◆</i>EEG<i>◆</i>EMG<i>◆</i>Sleep Study<i>◆</i></span>
+  </div></div></div>
+
+  <!-- departments -->
+  <section class="pad" id="departments">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="ey">Three departments</span>
+        <h2 class="big">Exactly what we do here.</h2>
+        <p>No hidden list — these are the 17 tests we perform at the centre, every working day.</p>
+      </div>
+      <div class="depts">
+        <a class="dc reveal" href="../pages/radiology.html">
+          <div class="ph"><span class="n">01 · RADIOLOGY</span><img src="../wp-content/uploads/2026/12/Ultrasound.png" alt="Radiology"/></div>
+          <div class="bd"><h3>Imaging &amp; radiology</h3><div class="ts"><span>Ultrasound</span><span>Digital X-Rays</span><span>HSG</span><span>FibroScan</span><span>Uroflowmetry</span></div><span class="go">Explore radiology <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a class="dc reveal" href="../pages/cardiology.html">
+          <div class="ph"><span class="n">02 · CARDIOLOGY</span><img src="../wp-content/uploads/2026/12/ECHO1.png" alt="Cardiology"/></div>
+          <div class="bd"><h3>Heart &amp; chest</h3><div class="ts"><span>ECG</span><span>ECHO</span><span>Stress ECHO</span><span>TMT</span><span>DSE</span><span>Holter</span><span>ABP</span><span>PFT</span></div><span class="go">Explore cardiology <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+        <a class="dc reveal" href="../pages/neurology.html">
+          <div class="ph"><span class="n">03 · NEUROLOGY</span><img src="../wp-content/uploads/2026/12/EEG.png" alt="Neurology"/></div>
+          <div class="bd"><h3>Nerve &amp; brain</h3><div class="ts"><span>EEG</span><span>NCV</span><span>EMG</span><span>Sleep Study</span></div><span class="go">Explore neurology <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- stats band -->
+  <div class="band">
+    <div class="band-in">
+      <h2 class="big">Trusted by thousands of families across <em>Gurugram</em>.</h2>
+      <div class="bst">
+        <div class="x reveal"><b data-count="25000" data-suffix="+">0</b><span>Happy patients</span></div>
+        <div class="x reveal"><b data-count="12" data-suffix="+">0</b><span>Years of experience</span></div>
+        <div class="x reveal"><b data-count="17" data-suffix="">0</b><span>Tests under one roof</span></div>
+        <div class="x reveal"><b data-count="6" data-suffix=" days">0</b><span>Open every week</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- gallery -->
+  <section class="pad" id="tests">
+    <div class="wrap">
+      <div class="head ctr reveal"><span class="ey">The full menu</span><h2 class="big">All 17 tests we perform.</h2><p>Tap any test to book it on WhatsApp in one message.</p></div>
+      <div class="cats reveal"><span class="cat on">All tests</span><span class="cat">Radiology</span><span class="cat">Cardiology</span><span class="cat">Neurology</span></div>
+      <div class="gg">
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20Ultrasound"><img src="../wp-content/uploads/2026/12/Ultrasound.png" alt="Ultrasound"/><div class="l">Ultrasound<small>Radiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20Digital%20X-Ray"><img src="../wp-content/uploads/2026/12/Digital-X-Rays.png" alt="Digital X-Rays"/><div class="l">Digital X-Rays<small>Radiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20HSG"><img src="../wp-content/uploads/2026/12/hsg.png" alt="HSG"/><div class="l">HSG<small>Radiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20FibroScan"><img src="../wp-content/uploads/2026/12/FibroScan.png" alt="FibroScan"/><div class="l">FibroScan<small>Radiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20Uroflowmetry"><img src="../wp-content/uploads/2026/12/Uroflowmetry1.png" alt="Uroflowmetry"/><div class="l">Uroflowmetry<small>Radiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20ECG"><img src="../wp-content/uploads/2026/12/ECG1.png" alt="ECG"/><div class="l">ECG<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20ECHO"><img src="../wp-content/uploads/2026/12/ECHO1.png" alt="ECHO"/><div class="l">ECHO<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20Stress%20ECHO"><img src="../wp-content/uploads/2026/12/Stress-ECHO.png" alt="Stress ECHO"/><div class="l">Stress ECHO<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20TMT"><img src="../wp-content/uploads/2026/12/TMT.png" alt="TMT"/><div class="l">TMT<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20DSE"><img src="../wp-content/uploads/2026/12/DSE.png" alt="DSE"/><div class="l">DSE<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20Holter%20Monitoring"><img src="../wp-content/uploads/2026/12/Holter-Monitoring.png" alt="Holter"/><div class="l">Holter<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20ABP%20Monitoring"><img src="../wp-content/uploads/2026/12/ABP-Monitoring.png" alt="ABP"/><div class="l">ABP Monitoring<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20PFT"><img src="../wp-content/uploads/2026/12/PFT1.png" alt="PFT"/><div class="l">PFT<small>Cardiology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20NCV"><img src="../wp-content/uploads/2026/12/NCV1.png" alt="NCV"/><div class="l">NCV<small>Neurology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20EEG"><img src="../wp-content/uploads/2026/12/EEG.png" alt="EEG"/><div class="l">EEG<small>Neurology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20EMG"><img src="../wp-content/uploads/2026/12/EMG.png" alt="EMG"/><div class="l">EMG<small>Neurology</small></div></a>
+        <a class="gi reveal" href="https://wa.me/919311344414?text=Book%20Sleep%20Study"><img src="../wp-content/uploads/2026/12/Sleep-Study.png" alt="Sleep Study"/><div class="l">Sleep Study<small>Neurology</small></div></a>
+        <a class="gi reveal" href="#contact" style="background:var(--black);display:flex;align-items:center;justify-content:center"><div class="l" style="color:#fff;padding:18px">Not sure?<small style="color:var(--gold)">Ask us →</small></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- process -->
+  <section class="pad" id="how" style="padding-top:0">
+    <div class="wrap">
+      <div class="head ctr reveal"><span class="ey">Simple as 1–2–3</span><h2 class="big">From booking to report in three steps.</h2></div>
+      <div class="steps">
+        <div class="stp reveal"><div class="n">1</div><h4>Book your slot</h4><p>Call or WhatsApp us with your doctor's slip. We confirm your time the same day.</p></div>
+        <div class="stp reveal"><div class="n">2</div><h4>Visit the centre</h4><p>First floor, Oodles Skywalk, Sector 83 — right on Dwarka Expressway. Most tests finish within the hour.</p></div>
+        <div class="stp reveal"><div class="n">3</div><h4>Get your report</h4><p>Reported in association with Medanta Labs, delivered same or next day on WhatsApp.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimonials -->
+  <section class="pad" id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="head ctr reveal"><span class="ey">★ 5.0 on Google</span><h2 class="big">What our patients say.</h2></div>
+      <div class="tg">
+        <div class="tc reveal"><div class="s">★★★★★</div><p>"Brand-new facilities with state-of-the-art diagnostic technology. The coordination with Medanta Labs makes the entire process incredibly smooth."</p><div class="w"><span class="av">S</span><div><b>Shikha Sharma</b><small>Google review</small></div></div></div>
+        <div class="tc reveal"><div class="s">★★★★★</div><p>"Quick appointment, gentle staff and my report was ready the next morning. Easy to reach right on Dwarka Expressway."</p><div class="w"><span class="av">R</span><div><b>Rajiv Sharma</b><small>Google review</small></div></div></div>
+        <div class="tc reveal"><div class="s">★★★★★</div><p>"Very clean centre and the team explains everything before the test. Genuinely hassle-free experience from booking to report."</p><div class="w"><span class="av">G</span><div><b>Gunjan Kukreja</b><small>Google review</small></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- final cta -->
+  <section class="final" id="contact">
+    <div class="wrap">
+      <div class="fcard reveal">
+        <div class="in">
+          <h2>Book your test today.</h2>
+          <a class="tel" href="tel:+919311344414">+91 93113 44414</a>
+          <p>Mon – Sat, 9 AM – 5 PM · First Floor, Oodles Skywalk, Sector 83, Gurugram · info@godsabodeimaging.com</p>
+          <div class="acts">
+            <a class="btn b-black" href="https://wa.me/919311344414">Message on WhatsApp</a>
+            <a class="btn b-wht" href="https://www.google.com/maps?q=Oodles+Skywalk,+Sector+83,+Gurugram">Open in Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div class="fcol">
+        <div class="fb"><img src="../wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-11-12-at-1.05.01-PM-1-270x270.png" alt=""/><span><b>God's Abode</b><small>Imaging Healthcare</small></span></div>
+        <p>Advanced diagnostic imaging and testing at Oodles Skywalk, Sector 83, Gurugram — in association with Medanta Labs.</p>
+      </div>
+      <div class="fcol"><h5>Explore</h5><a href="../pages/about-us.html">About Us</a><a href="../pages/services.html">Services</a><a href="../pages/international-patients.html">International Patients</a><a href="../pages/gallery.html">Gallery</a><a href="../pages/contact.html">Contact</a></div>
+      <div class="fcol"><h5>Departments</h5><a href="../pages/radiology.html">Radiology</a><a href="../pages/cardiology.html">Cardiology</a><a href="../pages/neurology.html">Neurology</a><a href="https://wa.me/919311344414">WhatsApp us</a></div>
+      <div class="fcol"><h5>Visit us</h5>
+        <div class="frow"><span>Mon – Sat</span><b>9 AM – 5 PM</b></div>
+        <div class="frow"><span>Sunday</span><b>Closed</b></div>
+        <div class="frow"><span>Reports</span><b>Same / next day</b></div>
+        <a href="https://www.google.com/maps?q=Oodles+Skywalk,+Sector+83,+Gurugram" style="color:var(--gold);padding-top:14px;font-weight:600">Oodles Skywalk, Sector 83 — Maps →</a>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 God's Abode Imaging Healthcare. All rights reserved.</span><span>In association with Medanta Labs</span></div>
+  </div>
+</footer>
+
+<script>
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=((i%4)*55)+'ms';io.observe(el);});
+  function anim(el){var t=+el.dataset.count,s=el.dataset.suffix||'',d=1500,t0=null;function f(n){return n>=1000?n.toLocaleString('en-IN'):n;}function tk(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/d,1),e=1-Math.pow(1-p,3);el.textContent=f(Math.round(t*e))+s;if(p<1)requestAnimationFrame(tk);}requestAnimationFrame(tk);}
+  var c=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var n=e.target.querySelector('[data-count]');if(n)anim(n);c.unobserve(e.target);}});},{threshold:.5});
+  document.querySelectorAll('.x').forEach(function(b){c.observe(b);});
+</script>
+</body>
+</html>
