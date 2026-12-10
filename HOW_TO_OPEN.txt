@@ -1,0 +1,79 @@
+Website scraped from: https://godsabodeimaging.com/
+Total pages  : 100
+Total assets : 828
+Errors       : 37
+
+──────────────────────────────────────────────────
+HOW TO VIEW THE SCRAPED SITE
+──────────────────────────────────────────────────
+
+Option 1 — Local server (recommended, most faithful):
+  1. Extract this ZIP anywhere on your computer.
+  2. Windows: double-click OPEN_SITE.bat
+     Mac/Linux: open a terminal in the 'scraped_site' folder and run
+                python3 serve.py
+  The site opens in your browser (needs Python installed).
+
+Option 2 — Direct file open:
+  Double-click index.html (or any file in pages/).
+  Pages, styles and images work, but browsers block some
+  modern scripts (ES modules) on file:// — sections that
+  depend on them may stay hidden. Use Option 1 then.
+
+──────────────────────────────────────────────────
+FOLDER STRUCTURE
+──────────────────────────────────────────────────
+
+  index.html      → Home page (the site's main page, at the root)
+  OPEN_SITE.bat / serve.py → local web server launcher
+  pages/          → Every other .html page (links between them work offline)
+  <other folders> → Assets at their original server paths
+                    (e.g. wp-content/, assets/, _next/ …)
+  _external/      → Assets from other hosts (CDNs, fonts …)
+
+Internal links point to the local pages. Social links (YouTube, Instagram,
+Facebook, etc.) and links to other websites keep their real URLs.
+Pages skipped by the depth/page limit still get a local link, so a click
+may show a local 'not found' instead of leaving the offline copy.
+
+──────────────────────────────────────────────────
+ERRORS DURING SCRAPE
+──────────────────────────────────────────────────
+
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/vendors/images/icon/bx_loader.gif: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/vendors/img/bx-slider/controls.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/vendors/owl-carousel/owl.video.play.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/vendors/vegas/overlays/02.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/vendors/timePicker/images/ui-icons_444444_256x240.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icon/caret.jpg: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/visa.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/mastercard.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/laser.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/diners.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/maestro.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/jcb.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/amex.png: HTTP 404
+  • https://godsabodeimaging.com/wp-content/themes/chirokind/assets/images/icons/credit-cards/discover.png: HTTP 404
+  • https://wp1.themevibrant.com/newwp/chirokind/wp-content/themes/chirokind//assets/images/breadcrumb/breadcrumb-1.jpg: timed out
+  • https://godsabodeimaging.com/home-page-02/: HTTP 404
+  • https://godsabodeimaging.com/home-page-03/: HTTP 404
+  • https://godsabodeimaging.com/home-page-04/: HTTP 404
+  • https://godsabodeimaging.com/home-page-05/: HTTP 404
+  • https://godsabodeimaging.com/home-page-10/: HTTP 404
+  • https://godsabodeimaging.com/home-page-08/: HTTP 404
+  • https://godsabodeimaging.com/home-page-09/: HTTP 404
+  • https://godsabodeimaging.com/home-page-06/: HTTP 404
+  • https://godsabodeimaging.com/home-page-07/: HTTP 404
+  • https://godsabodeimaging.com/home-onepage/: HTTP 404
+  • https://godsabodeimaging.com/our-therapists/: HTTP 404
+  • https://godsabodeimaging.com/services-style-02/: HTTP 404
+  • https://godsabodeimaging.com/new-patients/: HTTP 404
+  • https://godsabodeimaging.com/patient-special-offer/: HTTP 404
+  • https://godsabodeimaging.com/blog-style-02/: HTTP 404
+  • https://godsabodeimaging.com/gallery-style/: HTTP 404
+  • https://godsabodeimaging.com/gallery-full-screen/: HTTP 404
+  • https://godsabodeimaging.com/faqs/: HTTP 404
+  • https://godsabodeimaging.com/coming-soon-page/: HTTP 404
+  • https://wp1.themevibrant.com/newwp/chirokind/wp-content/uploads/2023/07/service-details-1-2-300x222.jpg: timed out
+  • https://godsabodeimaging.com/project/geriatic-therapy/: blocked by bot protection (challenge did not clear). Try the local manual verification option
+  • https://wp1.themevibrant.com/newwp/chirokind/wp-content/uploads/2023/07/service-details-2-3-300x223.jpg: timed out

@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "diagnostic imaging centre",
+ "primary": "Book an appointment",
+ "rounds": 3,
+ "start": "2026-12-10T07:55:41.255Z",
+ "by": "gate.mjs --start"
+}

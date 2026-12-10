@@ -1,0 +1,78 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f186238599-960.jpg",
+   "files": [
+    "photo-f186238599-500.jpg",
+    "photo-f186238599-960.jpg"
+   ],
+   "id": "f186238599",
+   "alt": "Medical examination room with ultrasound equipment",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Medical_examination_room_with_ultrasound_equipment.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f115015425-960.jpg",
+   "files": [
+    "photo-f115015425-500.jpg",
+    "photo-f115015425-960.jpg"
+   ],
+   "id": "f115015425",
+   "alt": "Hospital Radiology Room Philips DigitalDiagnost Digital Radiography System",
+   "by": "Ptrump16",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hospital_Radiology_Room_Philips_DigitalDiagnost_Digital_Radiography_System.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f24632740.jpg",
+   "files": [
+    "photo-f24632740-500.jpg",
+    "photo-f24632740-960.jpg",
+    "photo-f24632740.jpg"
+   ],
+   "id": "f24632740",
+   "alt": "PET scan",
+   "by": "liz west from Boxborough, MA",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:PET_scan.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f101969584.jpg",
+   "files": [
+    "photo-f101969584-500.jpg",
+    "photo-f101969584-960.jpg",
+    "photo-f101969584.jpg"
+   ],
+   "id": "f101969584",
+   "alt": "Installation of a CT Scan",
+   "by": "Obynel",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Installation_of_a_CT_Scan.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f15806508.jpg",
+   "files": [
+    "photo-f15806508-500.jpg",
+    "photo-f15806508-960.jpg",
+    "photo-f15806508.jpg"
+   ],
+   "id": "f15806508",
+   "alt": "X-ray Room",
+   "by": "Rtstudents",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:X-ray_Room.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
